@@ -1,0 +1,472 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.banner {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(71, 69, 69, 0.068), rgba(0, 0, 0, 0.877)), url(https://carsweek.ru/upload/iblock/7e3/7e36d853aa8dfe5636d2156a7c012d26.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.navbar {
+    width: 80%;
+    display: flex;
+    position: relative;
+    padding: 100px 0;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 250px;
+    cursor: pointer;
+    align-items: top;
+}
+
+li {
+    list-style: none;
+    display: inline;
+    margin: 0 25px;
+    position: relative;
+}
+
+li a {
+    text-decoration: none;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 25px;
+    top: 50px;
+    transition: all .5s;
+
+}
+
+
+.content {
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-80%);
+    color: #fff;
+    text-align: center;
+}
+
+.content h1 {
+    font-size: 50px;
+    word-spacing: 5px;
+}
+
+.content p {
+    font-size: 25px;
+    font-weight: 500;
+    margin: 10px;
+}
+
+#btn{
+    width: 200px;
+    padding: 16px 0;
+    margin: 20px 10px;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 30px;
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    cursor: pointer;
+    transition: all .5s;
+}
+
+#btn:hover {
+    border-color: aqua;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 0;
+    color: aqua;
+    transform: scale(1.1);
+    transition: all .5s;
+}
+
+li:hover {
+    transform: scale(1.1);
+    transition: all .5s;
+}
+
+li a:hover {
+    color: brown;
+}
+
+/* =========================================== */
+
+/* 2-qism */
+
+.card-section {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(71, 69, 69, 0.068), rgba(0, 0, 0, 0.877)), url(https://carsweek.ru/upload/iblock/7e3/7e36d853aa8dfe5636d2156a7c012d26.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+}
+
+.card {
+    width: 380px;
+    height: 500px;
+    background-image: linear-gradient(rgba(49, 6, 6, 0.185), rgba(22, 19, 19, 0.877)), url(https://i.pinimg.com/736x/96/d7/ab/96d7ab9ab17781135e789697575b725f.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.card-text {
+    width: 100%;
+    height: 70%;
+    /* border: 1px solid darkblue; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-text p {
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    display: none;
+
+}
+
+.card-buttons {
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-buttons button {
+    width: 150px;
+    padding: 10px 10px;
+    background-color: transparent;
+    border: 5px solid darkblue;
+    border-radius: 25px;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.card h1 {
+    display: none;
+    transition: all 0.9s;
+}
+
+.card:hover {
+    background-image: linear-gradient(rgba(49, 6, 6, 0.185), rgba(22, 19, 19, 0.877)), url(https://i.pinimg.com/736x/d3/fa/2b/d3fa2bcf7e85b148c8565baff84fcb96.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.02);
+    transition: all 0.9s;
+}
+
+.card:hover .card-text p {
+    color: #fff;
+    transition: all 0.9s;
+    display: inline;
+
+}
+
+.card:hover h1 {
+    display: inline;
+    color: #fff;
+    transition: all 0.9s;
+}
+
+.card:hover .card-buttons button {
+   
+    transform: scale(1.02);
+    transition: all 0.5s;
+}
+
+
+.card-container{
+    display: flex;
+    gap: 50px;
+}
+
+.card2-section {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(71, 69, 69, 0.068), rgba(0, 0, 0, 0.877)), url(https://carsweek.ru/upload/iblock/7e3/7e36d853aa8dfe5636d2156a7c012d26.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.card2 {
+    width: 380px;
+    height: 500px;
+    /* border: 1px solid darkblue ; */
+    background-image: linear-gradient(rgba(49, 6, 6, 0.185), rgba(22, 19, 19, 0.877)), url(https://i.pinimg.com/736x/96/d7/ab/96d7ab9ab17781135e789697575b725f.jpg);
+    background-repeat: no-repeat;
+    margin-left: 50px;
+    background-size: cover;
+    background-position: center;
+}
+
+.card-text2 {
+    width: 100%;
+    height: 70%;
+    /* border: 1px solid darkblue; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-text2 p {
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    display: none;
+
+}
+
+.card-buttons2 {
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-buttons2 button {
+    width: 150px;
+    padding: 10px 10px;
+    background-color: transparent;
+    border: 5px solid darkblue;
+    border-radius: 25px;
+    color: #fff;
+}
+
+.card2 h1 {
+    display: none;
+    transition: all 0.9s;
+}
+
+.card2:hover {
+    background-image: linear-gradient(rgba(49, 6, 6, 0.185), rgba(22, 19, 19, 0.877)), url(https://i.pinimg.com/736x/d3/fa/2b/d3fa2bcf7e85b148c8565baff84fcb96.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.02);
+    transition: all 0.9s;
+}
+
+.card2:hover .card-text p {
+    color:transparent;
+    transition: all 0.9s;
+    display: inline;
+
+}
+
+.card2:hover h1 {
+    display: inline;
+    color: #fff;
+    transition: all 0.9s;
+}
+
+.card2:hover .card-buttons2 button {
+    border: 5px solid rgba(0, 0, 0, 0.877);
+    transform: scale(1.02);
+    transition: all 0.5s;
+}
+
+
+
+.card-section3 {
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.card3 {
+    width: 380px;
+    height: 500px;
+    /* border: 1px solid darkblue ; */
+    background-image: linear-gradient(rgba(49, 6, 6, 0.185), rgba(22, 19, 19, 0.877)), url(https://i.pinimg.com/736x/96/d7/ab/96d7ab9ab17781135e789697575b725f.jpg);
+    background-repeat: no-repeat;
+    gap: 5px;
+    margin-top: 216px;
+    margin-left: 109px;
+    background-size: cover;
+    background-position: center;
+}
+
+.card-text3 {
+    width: 100%;
+    height: 70%;
+    /* border: 1px solid darkblue; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-text3 p {
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    display: none;
+
+}
+
+.card-buttons3 {
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-buttons3 button {
+    width: 150px;
+    padding: 10px 10px;
+    background-color: transparent;
+    border: 5px solid darkblue;
+    border-radius: 25px;
+    color: #fff;
+}
+
+.card3 h1 {
+    display: none;
+    transition: all 0.9s;
+}
+
+.card3:hover {
+    background-image: linear-gradient(rgba(49, 6, 6, 0.185), rgba(22, 19, 19, 0.877)), url(https://i.pinimg.com/736x/d3/fa/2b/d3fa2bcf7e85b148c8565baff84fcb96.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.02);
+    transition: all 0.9s;
+}
+
+.card3:hover .card-text3 p {
+    color:transparent;
+    transition: all 0.9s;
+    display: inline;
+
+}
+
+.card3:hover h1 {
+    display: inline;
+    color: #fff;
+    transition: all 0.9s;
+}
+
+.card3:hover .card-buttons3 button {
+    border: 5px solid rgba(0, 0, 0, 0.877);
+    transform: scale(1.02);
+    transition: all 0.5s;
+}
+
+
+.card-section4 {
+     width: 100%;
+    height: 100vh;
+    margin-top: -35px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.card4 {
+    width: 380px;
+    height: 500px;
+    /* border: 1px solid darkblue ; */
+    background-image: linear-gradient(rgba(49, 6, 6, 0.185), rgba(22, 19, 19, 0.877)), url(https://i.pinimg.com/736x/96/d7/ab/96d7ab9ab17781135e789697575b725f.jpg);
+    background-repeat: no-repeat;
+    margin-left: 1350px;
+    margin-top: -716px;
+    background-size: cover;
+    background-position: center;}
+
+.card-text4 {
+    width: 100%;
+    height: 70%;
+    /* border: 1px solid darkblue; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-text4 p {
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    display: none;
+
+}
+
+.card-buttons4 {
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-buttons4 button {
+    width: 150px;
+    padding: 10px 10px;
+    background-color: transparent;
+    border: 5px solid darkblue;
+    border-radius: 25px;
+    color: #fff;
+}
+
+.card4 h1 {
+    display: none;
+    transition: all 0.9s;
+}
+
+.card4:hover {
+    background-image: linear-gradient(rgba(49, 6, 6, 0.185), rgba(22, 19, 19, 0.877)), url(https://i.pinimg.com/736x/d3/fa/2b/d3fa2bcf7e85b148c8565baff84fcb96.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.02);
+    transition: all 0.9s;
+}
+
+.card4:hover .card-text4 p {
+    color:transparent;
+    transition: all 0.9s;
+    display: inline;
+
+}
+
+.card4:hover h1 {
+    display: inline;
+    color: #fff;
+    transition: all 0.9s;
+}
+
+.card4:hover .card-buttons4 button {
+    border: 5px solid rgba(0, 0, 0, 0.877);
+    transform: scale(1.02);
+    transition: all 0.5s;
+}
